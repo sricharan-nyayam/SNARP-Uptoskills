@@ -1078,3 +1078,4 @@ We welcome contributions that improve the platform's functionality, usability, a
 
 - Preethi
 - Abhinav Rahul
+- **[Sricharan Reddy Nyayam](https://github.com/sricharan-nyayam)** — Guest browsing UI and frontend engineering, authentication-gated Like/Comment/Share interactions, API integration, frontend regression testing and debugging. See the [feature branch](https://github.com/sricharan-nyayam/SNARP-Uptoskills/tree/feature/guest-frontend) and [handoff & test report](https://github.com/sricharan-nyayam/SNARP-Uptoskills/blob/feature/guest-frontend/frontend/FRONTEND_HANDOFF.md).
