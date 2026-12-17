@@ -199,7 +199,7 @@ cd frontend
 npm run dev
 ```
 
-Open **http://localhost:5173**, create an account, and post.
+Open the local Vite development address shown in your terminal (port 5173), create an account, and post.
 
 ### Available scripts
 
@@ -252,7 +252,7 @@ cp .env.docker.example .env
 docker compose up --build -d
 ```
 
-This starts PostgreSQL 17 and the app on **http://localhost:5000**. The image builds the frontend, installs only production dependencies, runs as the non-root `node` user and has a health check on `/api/health`. Put an HTTPS reverse proxy (Caddy, Nginx, a cloud load balancer) in front and set `TRUST_PROXY=1`.
+This starts PostgreSQL 17 and serves the app locally on port 5000. The image builds the frontend, installs only production dependencies, runs as the non-root `node` user and has a health check on `/api/health`. Put an HTTPS reverse proxy (Caddy, Nginx, a cloud load balancer) in front and set `TRUST_PROXY=1`.
 
 Generate secrets with:
 
